@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100811">
+<title>أسئلة لشمس ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  background:
+    radial-gradient(circle at top, #48203d 0%, transparent 45%),
+    linear-gradient(145deg, #100811, #1d1220, #100811);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255,255,255,0.055);
+  border: 1px solid rgba(255,92,154,0.3);
+  border-radius: 25px;
+  padding: 28px 22px;
+  box-shadow: 0 15px 60px #0008;
+  text-align: center;
+  backdrop-filter: blur(15px);
+}
+
+.heart {
+  font-size: 48px;
+  margin-bottom: 12px;
+  animation: beat 1.5s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.13); }
+}
+
+h1 {
+  color: #ff8fba;
+  font-size: 27px;
+  margin-bottom: 13px;
+}
+
+.intro {
+  color: #e8d8e3;
+  line-height: 1.9;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.progress {
+  width: 100%;
+  height: 6px;
+  background: #ffffff20;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 20%;
+  background: linear-gradient(90deg,#ff5c9a,#ffb4d0);
+  transition: 0.4s;
+}
+
+.counter {
+  color: #ff9abd;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.question {
+  font-size: 21px;
+  line-height: 1.7;
+  margin-bottom: 23px;
+  color: #fff;
+}
+
+textarea {
+  width: 100%;
+  min-height: 125px;
+  resize: vertical;
+  border: 1px solid #ff75a8;
+  border-radius: 15px;
+  background: #ffffff0b;
+  color: white;
+  padding: 15px;
+  font-family: Tahoma, Arial;
+  font-size: 15px;
+  outline: none;
+  line-height: 1.8;
+}
+
+textarea:focus {
+  border-color: #ffb4d0;
+  box-shadow: 0 0 15px #ff5c9a35;
+}
+
+textarea::placeholder {
+  color: #bba9b7;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 23px;
+}
+
+button {
+  border: none;
+  padding: 14px;
+  border-radius: 13px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: Tahoma;
+}
+
+.next {
+  flex: 1;
+  color: white;
+  background: linear-gradient(135deg,#ff5c9a,#bd397a);
+}
+
+.back {
+  color: white;
+  background: #ffffff18;
+  padding: 14px 20px;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+.step {
+  display: none;
+}
+
+.step.active {
+  display: block;
+  animation: appear .4s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.note {
+  color: #cdb9c9;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 22px;
+}
+
+.success {
+  display: none;
+  padding: 25px 5px;
+}
+
+.success h2 {
+  color: #ff9abd;
+  margin-bottom: 15px;
+}
+
+.success p {
+  line-height: 2;
+  color: #eee;
+}
+
+.footer {
+  margin-top: 22px;
+  color: #ff9abd;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="heart">❤️</div>
+
+  <h1>أسئلة لشمس</h1>
+
+  <p class="intro">
+    يا شمس، فيه شوية أسئلة نفسي أعرف إجاباتك عليها.
+    خدي وقتك وجاوبي بكل صراحة ومن قلبك.
+    إجاباتك هتوصل لصاحب الموقع على بريده الإلكتروني ❤️
+  </p>
+
+  <form id="questionForm"
+  action="https://formsubmit.co/moustafaalking495@gmail.com"
+  method="POST">
+
+    <input type="hidden" name="_subject"
+    value="إجابات شمس ❤️ - أسئلة خاصة">
+
+    <input type="hidden" name="_template"
+    value="table">
+
+    <div id="questions">
+
+      <div class="step active">
+        <div class="counter">السؤال 1 من 5</div>
+        <div class="progress"><div class="progress-bar"></div></div>
+        <h2 class="question">إيه أكتر حاجة بتحبيها فيا؟ ❤️</h2>
+        <textarea name="1- اكتر حاجة بتحبيها فيا"
+        placeholder="اكتبي إجابتك هنا..." required></textarea>
+      </div>
+
+      <div class="step">
+        <div class="counter">السؤال 2 من 5</div>
+        <div class="progress"><div class="progress-bar"></div></div>
+        <h2 class="question">إيه أول انطباع أخدتيه عني؟</h2>
+        <textarea name="2- اول انطباع"
+        placeholder="عايز أعرف أول إحساس جالك..." required></textarea>
+      </div>
+
+      <div class="step">
+        <div class="counter">السؤال 3 من 5</div>
+        <div class="progress"><div class="progress-bar"></div></div>
+        <h2 class="question">نفسك نكمل مع بعض؟ ❤️</h2>
+        <textarea name="3- نفسك نكمل مع بعض"
+        placeholder="احكيلي رأيك بصراحة..." required></textarea>
+      </div>
+
+      <div class="step">
+        <div class="counter">السؤال 4 من 5</div>
+        <div class="progress"><div class="progress-bar"></div></div>
+        <h2 class="question">في حاجة نفسك تقوليها ومقولتيهاش قبل كده؟</h2>
+        <textarea name="4- حاجة نفسك تقوليها"
+        placeholder="المساحة دي ليكي..." required></textarea>
+      </div>
+
+      <div class="step">
+        <div class="counter">السؤال 5 من 5</div>
+        <div class="progress"><div class="progress-bar"></div></div>
+        <h2 class="question">بتحبيني؟ 🥹❤️</h2>
+        <textarea name="5- بتحبيني"
+        placeholder="مستني إجابتك..." required></textarea>
+      </div>
+
+    </div>
+
+    <div class="buttons" id="buttons">
+      <button type="button" class="back"
+      id="backBtn" onclick="previousQuestion()"
+      style="display:none">السابق</button>
+
+      <button type="button" class="next"
+      id="nextBtn" onclick="nextQuestion()">
+      السؤال التالي ←
+      </button>
+    </div>
+
+    <p class="note">
+      إجاباتك هتتبعت لصاحب الموقع على البريد الإلكتروني
+      عند الضغط على إرسال.
+    </p>
+
+  </form>
+
+  <div class="success" id="success">
+    <div class="heart">💗</div>
+    <h2>شكراً يا شمس</h2>
+    <p>
+      إجاباتك اتبعتت بنجاح!
+      شكراً إنك خصصتي وقت وجاوبتي على الأسئلة.
+    </p>
+  </div>
+
+  <div class="footer">صُمم بكل حب ❤️</div>
+
+</div>
+
+<script>
+let current = 0;
+
+const steps = document.querySelectorAll(".step");
+const nextBtn = document.getElementById("nextBtn");
+const backBtn = document.getElementById("backBtn");
+const form = document.getElementById("questionForm");
+
+function showQuestion() {
+  steps.forEach((step, index) => {
+    step.classList.toggle("active", index === current);
+
+    const bar = step.querySelector(".progress-bar");
+    bar.style.width = ((current + 1) * 20) + "%";
+  });
+
+  backBtn.style.display = current === 0 ? "none" : "block";
+
+  nextBtn.textContent =
+    current === steps.length - 1
+    ? "إرسال الإجابات ❤️"
+    : "السؤال التالي ←";
+}
+
+function nextQuestion() {
+  const answer = steps[current].querySelector("textarea");
+
+  if (!answer.value.trim()) {
+    answer.focus();
+    alert("من فضلك اكتبي إجابتك الأول ❤️");
+    return;
+  }
+
+  if (current < steps.length - 1) {
+    current++;
+    showQuestion();
+  } else {
+    form.requestSubmit();
+  }
+}
+
+function previousQuestion() {
+  if (current > 0) {
+    current--;
+    showQuestion();
+  }
+}
+
+form.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (!form.reportValidity()) return;
+
+  nextBtn.disabled = true;
+  nextBtn.textContent = "جاري الإرسال...";
+
+  const data = new FormData(form);
+
+  const payload = Object.fromEntries(data.entries());
+
+  fetch("https://formsubmit.co/ajax/moustafaalking495@gmail.com", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Accept": "application/json"
+    },
+    body: JSON.stringify(payload)
+  })
+  .then(async response => {
+    let result;
+    try {
+      result = await response.json();
+    } catch (error) {
+      throw new Error("لم نتمكن من قراءة رد خدمة الإرسال.");
+    }
+
+    if (!response.ok || !(result.success === true || result.success === "true")) {
+      throw new Error(result.message || "خدمة البريد لم تقبل الإرسال.");
+    }
+
+    form.style.display = "none";
+    document.querySelector(".intro").style.display = "none";
+    document.getElementById("success").style.display = "block";
+  })
+  .catch(error => {
+    alert("لم يتم تأكيد إرسال الإجابات: " + error.message + "\nراجعي تفعيل البريد ومجلد الرسائل غير المرغوب فيها، ثم حاولي مرة أخرى.");
+    nextBtn.disabled = false;
+    nextBtn.textContent = "إرسال الإجابات ❤️";
+  });
+});
+
+showQuestion();
+</script>
+
+</body>
+</html>
+
